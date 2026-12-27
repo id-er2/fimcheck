@@ -10,6 +10,9 @@ anywhere.
 
 ## Use
 
+> **Windows:** type `python` where these examples say `python3`. The Python
+> installer puts `python` and `py` on PATH, not `python3`.
+
 ```console
 $ python3 fimcheck.py init /srv/www
 snapshot saved to /srv/www/.fimcheck.json (412 files)
